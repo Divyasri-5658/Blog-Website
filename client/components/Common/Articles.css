@@ -1,0 +1,20 @@
+.art {
+    background-color: rgb(183, 233, 5);
+    margin-bottom: 3rem;
+    padding: 20px;         /* optional padding inside the container */
+}
+
+.cards {
+    display: flex;
+    flex-direction: column; /* stack items vertically */
+    gap: 20px;              /* space between each card */
+    width: 100%;            /* occupy full width of parent */
+}
+
+.card-item {
+    background-color: #fff;           /* white background for cards */
+    padding: 15px;
+    border-radius: 8px;               /* rounded corners */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* subtle shadow */
+    flex: 1;                           /* occupy full width inside column */
+}

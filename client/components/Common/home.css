@@ -1,0 +1,16 @@
+.write{
+    background-image:url('https://i.pinimg.com/736x/36/f2/13/36f2136bc5587431f9565811970a7711.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    padding-top: 60px;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    text-align: center;
+    color:#f50de1;
+    
+    
+}
